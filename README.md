@@ -167,8 +167,8 @@ con Jekyll.
 - **28 fotos pendientes:** no están en la web oficial de su marca (Dexter, Genesis,
   Ace, SSS, Vise y Sweet bloquean el acceso o no publican catálogo; Storm no tiene
   ficha de Equinox Pearl, Gremlin Pearl, Rockstar ni Tropical Surge Midnight)
-- **«RAPTOR» (230 €):** Motiv tiene varias (Raptor Pursuit, Altitude, Supreme) y el
-  Excel no dice cuál es
+- **«RAPTOR» (230 €):** está publicada como «Motiv Raptor», porque Raptor es línea
+  de Motiv, pero el Excel no dice si es la Pursuit, la Altitude o la Supreme
 - Precios del taller en `catalogo.html`: están marcados como `dato-pendiente`
 - **Rellenar los huecos legales:** en `aviso-legal.html` y `privacidad.html`
   busca `dato-pendiente` (salen resaltados en amarillo en la página) y sustituye

@@ -215,6 +215,24 @@
     }
   },
   {
+    "id": "motiv-raptor",
+    "nombre": "Motiv Raptor",
+    "marca": "Motiv",
+    "categoria": "Bolas",
+    "precio": 230.0,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Motiv Raptor. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
     "id": "motiv-supra-sport",
     "nombre": "Motiv Supra Sport",
     "marca": "Motiv",
@@ -718,24 +736,6 @@
       "Pesos disponibles": "12 lbs, 14 lbs",
       "Perforación": "Incluida, a medida en nuestro taller",
       "Referencia": "SWEET0082-01-12 / SWEET0082-01-14"
-    }
-  },
-  {
-    "id": "raptor",
-    "nombre": "Raptor",
-    "marca": "XTM Bowling",
-    "categoria": "Bolas",
-    "precio": 230.0,
-    "precioAnterior": null,
-    "art": "ball",
-    "foto": null,
-    "badge": null,
-    "destacado": false,
-    "stock": "disponible",
-    "descripcion": "Bola Raptor. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
-    "especificaciones": {
-      "Marca": "XTM Bowling",
-      "Perforación": "Incluida, a medida en nuestro taller"
     }
   },
   {
@@ -1716,6 +1716,41 @@
     }
   },
   {
+    "id": "piedra-de-deslizamiento-para-suela",
+    "nombre": "Piedra de deslizamiento para suela",
+    "marca": "Sin marca",
+    "categoria": "Accesorios",
+    "precio": 11.0,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Piedra de deslizamiento para suela. Prepara la suela para que el deslizamiento sea el mismo en cualquier bolera.",
+    "especificaciones": {
+      "Marca": "Sin marca"
+    }
+  },
+  {
+    "id": "soporte-de-pared-deluxe-para-bola",
+    "nombre": "Soporte de pared Deluxe para bola",
+    "marca": "Sin marca",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "soporte-de-pared-deluxe-para-bola.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Soporte de pared Deluxe para bola. Para exponer la bola en casa o en la tienda sin que ruede.",
+    "especificaciones": {
+      "Marca": "Sin marca",
+      "Referencia": "ACDLXBCRG"
+    }
+  },
+  {
     "id": "storm-xtra-grip-negra-munequera-talla-s",
     "nombre": "Storm Xtra-Grip negra — muñequera talla S",
     "marca": "Storm",
@@ -1910,41 +1945,6 @@
     "descripcion": "Vise It Tool — llave de insertos. Herramienta de pro shop: la usamos en el taller y también la vendemos para que la lleves en la bolsa.",
     "especificaciones": {
       "Marca": "Vise"
-    }
-  },
-  {
-    "id": "piedra-de-deslizamiento-para-suela",
-    "nombre": "Piedra de deslizamiento para suela",
-    "marca": "XTM Bowling",
-    "categoria": "Accesorios",
-    "precio": 11.0,
-    "precioAnterior": null,
-    "art": "care",
-    "foto": null,
-    "badge": null,
-    "destacado": false,
-    "stock": "disponible",
-    "descripcion": "Piedra de deslizamiento para suela. Prepara la suela para que el deslizamiento sea el mismo en cualquier bolera.",
-    "especificaciones": {
-      "Marca": "XTM Bowling"
-    }
-  },
-  {
-    "id": "soporte-de-pared-deluxe-para-bola",
-    "nombre": "Soporte de pared Deluxe para bola",
-    "marca": "XTM Bowling",
-    "categoria": "Accesorios",
-    "precio": null,
-    "precioAnterior": null,
-    "art": "care",
-    "foto": "soporte-de-pared-deluxe-para-bola.jpg",
-    "badge": null,
-    "destacado": false,
-    "stock": "disponible",
-    "descripcion": "Soporte de pared Deluxe para bola. Para exponer la bola en casa o en la tienda sin que ruede.",
-    "especificaciones": {
-      "Marca": "XTM Bowling",
-      "Referencia": "ACDLXBCRG"
     }
   }
 ]
