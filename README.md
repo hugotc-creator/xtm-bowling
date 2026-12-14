@@ -86,10 +86,13 @@ márgenes a la vista. Para publicar un precio, pon el número en `precio` dentro
 
 ### Fotos de ambiente
 
-Las fotos de pista, bolos y zapatillas están en `assets/img/fotos/` y son todas
+Las fotos de pistas, bolos y bolas están en `assets/img/fotos/` y son todas
 **CC0 1.0 (dominio público)**, localizadas con Openverse filtrando por esa licencia:
 uso comercial permitido, sin atribución obligatoria. El origen de cada una queda
 anotado en [`assets/img/fotos/CREDITOS.md`](assets/img/fotos/CREDITOS.md).
+
+Dos condiciones para cualquier foto que se añada: licencia CC0 (o equivalente de uso
+comercial libre) y **sin personas ni partes del cuerpo** en el encuadre.
 
 ### Fotos de producto
 
