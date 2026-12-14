@@ -1,82 +1,257 @@
 [
   {
-    "id": "storm-phaze-ii",
-    "nombre": "Storm Phaze II",
-    "marca": "Storm",
+    "id": "900-global-vengeance",
+    "nombre": "900 Global Vengeance",
+    "marca": "900 Global",
     "categoria": "Bolas",
-    "precio": 209,
-    "precioAnterior": 239,
-    "art": "ball",
-    "badge": "Oferta",
-    "destacado": true,
-    "stock": "disponible",
-    "descripcion": "La reactiva de alto rendimiento más vendida del taller. Núcleo asimétrico y cobertura TX-16 para un arco fuerte y continuo en aceite medio.",
-    "especificaciones": {
-      "Tipo de cobertura": "Reactiva perlada TX-16",
-      "Núcleo": "Velocity asimétrico",
-      "Condición de pista": "Aceite medio a medio-largo",
-      "Pesos disponibles": "12 a 16 lb",
-      "RG / Diferencial": "2.49 / 0.051"
-    }
-  },
-  {
-    "id": "hammer-black-widow",
-    "nombre": "Hammer Black Widow 2.0",
-    "marca": "Hammer",
-    "categoria": "Bolas",
-    "precio": 235,
+    "precio": null,
     "precioAnterior": null,
     "art": "ball",
-    "badge": "Nuevo",
-    "destacado": true,
-    "stock": "disponible",
-    "descripcion": "Reacción agresiva en la parte final de la pista. Pensada para jugadores con revoluciones altas que buscan una entrada fuerte al bolsillo.",
-    "especificaciones": {
-      "Tipo de cobertura": "Aggression Solid",
-      "Núcleo": "Gas Mask asimétrico",
-      "Condición de pista": "Aceite medio a pesado",
-      "Pesos disponibles": "12 a 16 lb",
-      "RG / Diferencial": "2.50 / 0.058"
-    }
-  },
-  {
-    "id": "roto-grip-hustle-ink",
-    "nombre": "Roto Grip Hustle Ink",
-    "marca": "Roto Grip",
-    "categoria": "Bolas",
-    "precio": 129,
-    "precioAnterior": null,
-    "art": "ball",
+    "foto": "900-global-vengeance.jpg",
     "badge": null,
     "destacado": false,
     "stock": "disponible",
-    "descripcion": "La entrada ideal al mundo de las bolas reactivas: control predecible y buen precio para quien da el salto desde una bola de casa.",
+    "descripcion": "Bola 900 Global Vengeance. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
     "especificaciones": {
-      "Tipo de cobertura": "Reactiva sólida",
-      "Núcleo": "Hustle simétrico",
-      "Condición de pista": "Aceite medio",
-      "Pesos disponibles": "10 a 16 lb",
-      "RG / Diferencial": "2.57 / 0.031"
+      "Marca": "900 Global",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "GBBBMGRR14 / GBBBMGRR15"
     }
   },
   {
-    "id": "brunswick-rhino",
-    "nombre": "Brunswick Rhino",
-    "marca": "Brunswick",
+    "id": "900-global-vengeance-returns",
+    "nombre": "900 Global Vengeance Returns",
+    "marca": "900 Global",
     "categoria": "Bolas",
-    "precio": 109,
-    "precioAnterior": 125,
+    "precio": null,
+    "precioAnterior": null,
     "art": "ball",
-    "badge": "Oferta",
+    "foto": "900-global-vengeance-returns.jpg",
+    "badge": null,
     "destacado": false,
     "stock": "disponible",
-    "descripcion": "Un clásico del inventario. Reacción suave y continua, perfecta como segunda bola o como primera bola perforada a medida.",
+    "descripcion": "Bola 900 Global Vengeance Returns. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
     "especificaciones": {
-      "Tipo de cobertura": "R-16 reactiva",
-      "Núcleo": "Rhino simétrico",
-      "Condición de pista": "Aceite ligero a medio",
-      "Pesos disponibles": "8 a 16 lb",
-      "RG / Diferencial": "2.58 / 0.030"
+      "Marca": "900 Global",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "columbia-300-white-dot-scarlet-gold-black",
+    "nombre": "Columbia 300 White Dot Scarlet/Gold/Black",
+    "marca": "Columbia 300",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "columbia-300-white-dot-scarlet-gold-black.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Columbia 300 White Dot Scarlet/Gold/Black. La tenemos en tienda en 12 lbs, 14 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Columbia 300",
+      "Pesos disponibles": "12 lbs, 14 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "SPWDCA252-12 / SPWDCA252-14"
+    }
+  },
+  {
+    "id": "hammer-black-widow-tour-v1",
+    "nombre": "Hammer Black Widow Tour V1",
+    "marca": "Hammer",
+    "categoria": "Bolas",
+    "precio": 200.0,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "hammer-black-widow-tour-v1.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Hammer Black Widow Tour V1. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Hammer",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "hammer-full-effect",
+    "nombre": "Hammer Full Effect",
+    "marca": "Hammer",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "hammer-full-effect.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Hammer Full Effect. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Hammer",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "FB271-14 / FB271-15"
+    }
+  },
+  {
+    "id": "hammer-purple-pearl-urethane-78d",
+    "nombre": "Hammer Purple Pearl Urethane 78D",
+    "marca": "Hammer",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "hammer-purple-pearl-urethane-78d.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Hammer Purple Pearl Urethane 78D. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Hammer",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "FB272-14 / FB272-15"
+    }
+  },
+  {
+    "id": "motiv-ascend-dark-purple-purple-blue",
+    "nombre": "Motiv Ascend Dark Purple/Purple/Blue",
+    "marca": "Motiv",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "motiv-ascend-dark-purple-purple-blue.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Motiv Ascend Dark Purple/Purple/Blue. La tenemos en tienda en 12 lbs, 13 lbs, 14 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Pesos disponibles": "12 lbs, 13 lbs, 14 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "MTVBASDPB-12 / MTVBASDPB-13 / MTVBASDPB-14"
+    }
+  },
+  {
+    "id": "motiv-evoke-hysteria",
+    "nombre": "Motiv Evoke Hysteria",
+    "marca": "Motiv",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "motiv-evoke-hysteria.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Motiv Evoke Hysteria. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "MTVBEVHYS-14 / MTVBEVHYS-15"
+    }
+  },
+  {
+    "id": "motiv-max-thrill-hybrid",
+    "nombre": "Motiv Max Thrill Hybrid",
+    "marca": "Motiv",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "motiv-max-thrill-hybrid.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Motiv Max Thrill Hybrid. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "MTVBMTHHY-14 / MTVBMTHHY-15"
+    }
+  },
+  {
+    "id": "motiv-primal-ghost",
+    "nombre": "Motiv Primal Ghost",
+    "marca": "Motiv",
+    "categoria": "Bolas",
+    "precio": 220.0,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "motiv-primal-ghost.jpg",
+    "badge": null,
+    "destacado": true,
+    "stock": "disponible",
+    "descripcion": "Bola Motiv Primal Ghost. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "motiv-propel-navy-blue-red",
+    "nombre": "Motiv Propel Navy/Blue/Red",
+    "marca": "Motiv",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Motiv Propel Navy/Blue/Red. La tenemos en tienda en 13 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Pesos disponibles": "13 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "MTVBPLNBR-13 / MTVBPLNBR-15"
+    }
+  },
+  {
+    "id": "motiv-supra-sport",
+    "nombre": "Motiv Supra Sport",
+    "marca": "Motiv",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "motiv-supra-sport.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Motiv Supra Sport. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "MTVBSPSSB-14 / MTVBSPSSB-15"
+    }
+  },
+  {
+    "id": "motiv-venom-hysteria",
+    "nombre": "Motiv Venom Hysteria",
+    "marca": "Motiv",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "motiv-venom-hysteria.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Motiv Venom Hysteria. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "MTVBVMHYS-14 / MTVBVMHYS-15"
     }
   },
   {
@@ -84,279 +259,1692 @@
     "nombre": "Motiv Venom Shock",
     "marca": "Motiv",
     "categoria": "Bolas",
-    "precio": 195,
+    "precio": null,
     "precioAnterior": null,
     "art": "ball",
+    "foto": "motiv-venom-shock.jpg",
     "badge": null,
-    "destacado": true,
-    "stock": "ultimas",
-    "descripcion": "Lectura temprana de la pista con salida limpia del aceite. La favorita de los jugadores de liga que necesitan repetir el tiro semana tras semana.",
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Motiv Venom Shock. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
     "especificaciones": {
-      "Tipo de cobertura": "Turmoil MFS perlada",
-      "Núcleo": "Gear simétrico",
-      "Condición de pista": "Aceite medio",
-      "Pesos disponibles": "12 a 16 lb",
-      "RG / Diferencial": "2.49 / 0.039"
+      "Marca": "Motiv",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "MTVBVSPPS-14 / MTVBVSPPS-15"
     }
   },
   {
-    "id": "storm-ice-spare",
-    "nombre": "Storm Ice Storm",
+    "id": "roto-grip-gremlin-pearl",
+    "nombre": "Roto Grip Gremlin Pearl",
+    "marca": "Roto Grip",
+    "categoria": "Bolas",
+    "precio": 200.0,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Roto Grip Gremlin Pearl. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Roto Grip",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "roto-grip-gremlin-tour-x",
+    "nombre": "Roto Grip Gremlin Tour-X",
+    "marca": "Roto Grip",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "roto-grip-gremlin-tour-x.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Roto Grip Gremlin Tour-X. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Roto Grip",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMRGV14 / BBMRGV15"
+    }
+  },
+  {
+    "id": "roto-grip-rst-hyperdrive-pearl",
+    "nombre": "Roto Grip RST Hyperdrive Pearl",
+    "marca": "Roto Grip",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "roto-grip-rst-hyperdrive-pearl.jpg",
+    "badge": null,
+    "destacado": true,
+    "stock": "disponible",
+    "descripcion": "Bola Roto Grip RST Hyperdrive Pearl. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Roto Grip",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMRYR14 / BBMRYR15"
+    }
+  },
+  {
+    "id": "roto-grip-rockstar",
+    "nombre": "Roto Grip Rockstar",
+    "marca": "Roto Grip",
+    "categoria": "Bolas",
+    "precio": 200.0,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Roto Grip Rockstar. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Roto Grip",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "roto-grip-transform-pearl",
+    "nombre": "Roto Grip Transform Pearl",
+    "marca": "Roto Grip",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "roto-grip-transform-pearl.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Roto Grip Transform Pearl. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Roto Grip",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "roto-grip-transformer",
+    "nombre": "Roto Grip Transformer",
+    "marca": "Roto Grip",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "roto-grip-transformer.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Roto Grip Transformer. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Roto Grip",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMRLL14 / BBMRLL15"
+    }
+  },
+  {
+    "id": "storm-q-tour-edition",
+    "nombre": "Storm !Q Tour Edition",
     "marca": "Storm",
     "categoria": "Bolas",
-    "precio": 95,
+    "precio": null,
     "precioAnterior": null,
     "art": "ball",
+    "foto": "storm-q-tour-edition.jpg",
     "badge": null,
     "destacado": false,
     "stock": "disponible",
-    "descripcion": "Bola de plástico para bolos sueltos y tiros rectos. No lee el aceite, así que va donde la apuntas: imprescindible en la bolsa de competición.",
+    "descripcion": "Bola Storm !Q Tour Edition. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
     "especificaciones": {
-      "Tipo de cobertura": "Poliéster",
-      "Núcleo": "Simétrico de plástico",
-      "Condición de pista": "Cualquiera (tiro recto)",
-      "Pesos disponibles": "10 a 16 lb",
-      "RG / Diferencial": "2.57 / 0.015"
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMTQT14 / BBMTQT15"
     }
   },
   {
-    "id": "dexter-sst-8-pro",
-    "nombre": "Dexter SST 8 Pro",
-    "marca": "Dexter",
-    "categoria": "Zapatos",
-    "precio": 269,
+    "id": "storm-alpha-crux",
+    "nombre": "Storm Alpha Crux",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
     "precioAnterior": null,
-    "art": "shoe",
-    "badge": "Pro Shop",
+    "art": "ball",
+    "foto": "storm-alpha-crux.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Alpha Crux. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "storm-bionic",
+    "nombre": "Storm Bionic",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-bionic.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Bionic. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMVBI14 / BBMVBI15"
+    }
+  },
+  {
+    "id": "storm-clear-teal",
+    "nombre": "Storm Clear Teal",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-clear-teal.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Clear Teal. La tenemos en tienda en 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBPVRT15"
+    }
+  },
+  {
+    "id": "storm-clear-teal-mini-bola",
+    "nombre": "Storm Clear Teal mini bola",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Clear Teal mini bola.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Referencia": "ACMBVRT"
+    }
+  },
+  {
+    "id": "storm-equinox-pearl",
+    "nombre": "Storm Equinox Pearl",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": 231.0,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Equinox Pearl. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "storm-equinox-solid",
+    "nombre": "Storm Equinox Solid",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": 231.0,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-equinox-solid.jpg",
+    "badge": null,
     "destacado": true,
     "stock": "disponible",
-    "descripcion": "Zapato de competición con suela y talón intercambiables. Ajustas el deslizamiento al aproche de cada bolera en segundos.",
+    "descripcion": "Bola Storm Equinox Solid. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
     "especificaciones": {
-      "Tipo": "Competición, suela intercambiable",
-      "Mano": "Derecha o izquierda (indicar al pedir)",
-      "Material": "Piel con paneles de microfibra",
-      "Tallas disponibles": "39 a 46 EU",
-      "Incluye": "3 suelas, 2 talones y bolsa de transporte"
+      "Marca": "Storm",
+      "Perforación": "Incluida, a medida en nuestro taller"
     }
   },
   {
-    "id": "dexter-ricky-iv",
-    "nombre": "Dexter Ricky IV",
-    "marca": "Dexter",
-    "categoria": "Zapatos",
-    "precio": 79,
-    "precioAnterior": 89,
-    "art": "shoe",
-    "badge": "Oferta",
+    "id": "storm-hy-road",
+    "nombre": "Storm Hy-Road",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-hy-road.jpg",
+    "badge": null,
     "destacado": false,
     "stock": "disponible",
-    "descripcion": "El zapato de entrada con mejor relación precio-duración. Suela universal que desliza con ambos pies, ideal para liga recreativa.",
+    "descripcion": "Bola Storm Hy-Road. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
     "especificaciones": {
-      "Tipo": "Suela universal fija",
-      "Mano": "Ambidiestro",
-      "Material": "Sintético transpirable",
-      "Tallas disponibles": "38 a 47 EU",
-      "Incluye": "Par de cordones de repuesto"
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMTTY14 / BBMTTY15"
     }
   },
   {
-    "id": "kr-strikeforce-flyer",
-    "nombre": "KR Strikeforce Flyer",
+    "id": "storm-ion-max-pearl",
+    "nombre": "Storm Ion Max Pearl",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-ion-max-pearl.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Ion Max Pearl. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMVIM14 / BBMVIM15"
+    }
+  },
+  {
+    "id": "storm-ion-pro",
+    "nombre": "Storm Ion Pro",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": 215.0,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-ion-pro.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Ion Pro. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "storm-monsoon",
+    "nombre": "Storm Monsoon",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-monsoon.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Monsoon. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMVMN14 / BBMVMN15"
+    }
+  },
+  {
+    "id": "storm-norm-duke-clear-bola-de-spare",
+    "nombre": "Storm Norm Duke Clear — bola de spare",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Norm Duke Clear — bola de spare. La tenemos en tienda en 14 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "S312-14"
+    }
+  },
+  {
+    "id": "storm-phaze-ii",
+    "nombre": "Storm Phaze II",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-phaze-ii.jpg",
+    "badge": null,
+    "destacado": true,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Phaze II. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMTZA14 / BBMTZA15"
+    }
+  },
+  {
+    "id": "storm-phaze-ii-pearl",
+    "nombre": "Storm Phaze II Pearl",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-phaze-ii-pearl.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Phaze II Pearl. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMVZP14 / BBMVZP15"
+    }
+  },
+  {
+    "id": "storm-rocket-a-i",
+    "nombre": "Storm Rocket A.I.",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": "storm-rocket-a-i.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Rocket A.I.. La tenemos en tienda en 14 lbs, 15 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "14 lbs, 15 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMVRC14 / BBMVRC15"
+    }
+  },
+  {
+    "id": "storm-tropical-surge-midnight",
+    "nombre": "Storm Tropical Surge Midnight",
+    "marca": "Storm",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Storm Tropical Surge Midnight. La tenemos en tienda en 12 lbs, 13 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Pesos disponibles": "12 lbs, 13 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "BBMVMD12 / BBMVMD13"
+    }
+  },
+  {
+    "id": "sweet-blood-red-black-white",
+    "nombre": "Sweet Blood Red/Black/White",
+    "marca": "Sweet",
+    "categoria": "Bolas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Sweet Blood Red/Black/White. La tenemos en tienda en 12 lbs, 14 lbs. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "Sweet",
+      "Pesos disponibles": "12 lbs, 14 lbs",
+      "Perforación": "Incluida, a medida en nuestro taller",
+      "Referencia": "SWEET0082-01-12 / SWEET0082-01-14"
+    }
+  },
+  {
+    "id": "raptor",
+    "nombre": "Raptor",
+    "marca": "XTM Bowling",
+    "categoria": "Bolas",
+    "precio": 230.0,
+    "precioAnterior": null,
+    "art": "ball",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bola Raptor. El precio incluye la perforación a medida en nuestro taller: te medimos el span y la posición de los dedos antes de taladrarla.",
+    "especificaciones": {
+      "Marca": "XTM Bowling",
+      "Perforación": "Incluida, a medida en nuestro taller"
+    }
+  },
+  {
+    "id": "kr-strikeforce-arrow-ft-black-red",
+    "nombre": "KR Strikeforce Arrow FT Black/Red",
     "marca": "KR Strikeforce",
     "categoria": "Zapatos",
-    "precio": 59,
+    "precio": null,
     "precioAnterior": null,
     "art": "shoe",
+    "foto": "kr-strikeforce-arrow-ft-black-red.jpg",
     "badge": null,
     "destacado": false,
     "stock": "disponible",
-    "descripcion": "Ligero, cómodo y sin complicaciones. Perfecto para quien juega una o dos veces al mes y quiere dejar de alquilar zapatos.",
+    "descripcion": "Zapatilla de bolos KR Strikeforce Arrow FT Black/Red. Suela de deslizamiento en el pie de apoyo y goma de frenado en el otro. Tallas en stock: 8.5, 9.5, 10.5, 11.5 US. Pruébatela en tienda antes de llevártela.",
     "especificaciones": {
-      "Tipo": "Suela universal fija",
-      "Mano": "Ambidiestro",
-      "Material": "Sintético con malla",
-      "Tallas disponibles": "39 a 46 EU",
-      "Incluye": "Plantilla acolchada"
+      "Marca": "KR Strikeforce",
+      "Tallas disponibles": "8.5, 9.5, 10.5, 11.5 US",
+      "Referencia": "KRSM098085 / KRSM098095 / KRSM098105 / KRSM098115"
     }
   },
   {
-    "id": "brunswick-tzone-dama",
-    "nombre": "Brunswick TZone Mujer",
-    "marca": "Brunswick",
+    "id": "kr-strikeforce-glitz-lady-black-magenta",
+    "nombre": "KR Strikeforce Glitz Lady Black/Magenta",
+    "marca": "KR Strikeforce",
     "categoria": "Zapatos",
-    "precio": 65,
+    "precio": null,
     "precioAnterior": null,
     "art": "shoe",
+    "foto": null,
     "badge": null,
     "destacado": false,
-    "stock": "ultimas",
-    "descripcion": "Horma femenina con soporte de arco reforzado. Deslizamiento suave y acabado que aguanta una temporada completa de liga.",
+    "stock": "disponible",
+    "descripcion": "Zapatilla de bolos KR Strikeforce Glitz Lady Black/Magenta. Suela de deslizamiento en el pie de apoyo y goma de frenado en el otro. Tallas en stock: 8 US. Pruébatela en tienda antes de llevártela.",
     "especificaciones": {
-      "Tipo": "Suela universal fija",
-      "Mano": "Ambidiestro",
-      "Material": "Sintético acolchado",
-      "Tallas disponibles": "36 a 42 EU",
-      "Incluye": "Bolsa de tela"
+      "Marca": "KR Strikeforce",
+      "Tallas disponibles": "8 US",
+      "Referencia": "KRSL097080"
     }
   },
   {
-    "id": "storm-rolling-thunder-3",
-    "nombre": "Storm Rolling Thunder 3 Bolas",
+    "id": "kr-strikeforce-glitz-lady-black-purple",
+    "nombre": "KR Strikeforce Glitz Lady Black/Purple",
+    "marca": "KR Strikeforce",
+    "categoria": "Zapatos",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "shoe",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Zapatilla de bolos KR Strikeforce Glitz Lady Black/Purple. Suela de deslizamiento en el pie de apoyo y goma de frenado en el otro. Tallas en stock: 7, 8, 9 US. Pruébatela en tienda antes de llevártela.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Tallas disponibles": "7, 8, 9 US",
+      "Referencia": "KRSL086070 / KRSL086080 / KRSL086090"
+    }
+  },
+  {
+    "id": "kr-strikeforce-tpc-hype-black-iridescent",
+    "nombre": "KR Strikeforce TPC Hype Black/Iridescent",
+    "marca": "KR Strikeforce",
+    "categoria": "Zapatos",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "shoe",
+    "foto": "kr-strikeforce-tpc-hype-black-iridescent.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Zapatilla de bolos KR Strikeforce TPC Hype Black/Iridescent. Suela de deslizamiento en el pie de apoyo y goma de frenado en el otro. Tallas en stock: 9.5, 10, 10.5, 11.5 US. Pruébatela en tienda antes de llevártela.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Tallas disponibles": "9.5, 10, 10.5, 11.5 US",
+      "Referencia": "M-884-095 / M-884-105 / M-884-115"
+    }
+  },
+  {
+    "id": "kr-strikeforce-tpc-hype-grey-camo",
+    "nombre": "KR Strikeforce TPC Hype Grey/Camo",
+    "marca": "KR Strikeforce",
+    "categoria": "Zapatos",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "shoe",
+    "foto": "kr-strikeforce-tpc-hype-grey-camo.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Zapatilla de bolos KR Strikeforce TPC Hype Grey/Camo. Suela de deslizamiento en el pie de apoyo y goma de frenado en el otro. Tallas en stock: 9.5, 11, 11.5 US. Pruébatela en tienda antes de llevártela.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Tallas disponibles": "9.5, 11, 11.5 US",
+      "Referencia": "M-872-09.5 / M-872-11.0 / M-872-11.5"
+    }
+  },
+  {
+    "id": "kr-strikeforce-diamond-add-a-bag-black",
+    "nombre": "KR Strikeforce Diamond Add-A-Bag Black",
+    "marca": "KR Strikeforce",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": "kr-strikeforce-diamond-add-a-bag-black.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bolsa auxiliar KR Strikeforce Diamond Add-A-Bag Black. Se engancha encima del trolley para llevar zapatillas, gamuzas y accesorios sin abrir la bolsa principal.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "KR8704-02"
+    }
+  },
+  {
+    "id": "kr-strikeforce-joey-pro-add-a-bag-black",
+    "nombre": "KR Strikeforce Joey Pro Add-A-Bag Black",
+    "marca": "KR Strikeforce",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": "kr-strikeforce-joey-pro-add-a-bag-black.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bolsa auxiliar KR Strikeforce Joey Pro Add-A-Bag Black. Se engancha encima del trolley para llevar zapatillas, gamuzas y accesorios sin abrir la bolsa principal.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "KR870502"
+    }
+  },
+  {
+    "id": "kr-strikeforce-joey-pro-add-a-bag-donut",
+    "nombre": "KR Strikeforce Joey Pro Add-A-Bag Donut",
+    "marca": "KR Strikeforce",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bolsa auxiliar KR Strikeforce Joey Pro Add-A-Bag Donut. Se engancha encima del trolley para llevar zapatillas, gamuzas y accesorios sin abrir la bolsa principal.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "KR870584"
+    }
+  },
+  {
+    "id": "kr-strikeforce-konvoy-trolley-3-bolas-black-smoke",
+    "nombre": "KR Strikeforce Konvoy — trolley 3 bolas Black/Smoke",
+    "marca": "KR Strikeforce",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": "kr-strikeforce-konvoy-trolley-3-bolas-black-smoke.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Trolley de tres bolas KR Strikeforce Konvoy — trolley 3 bolas Black/Smoke. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "KR8340-0207"
+    }
+  },
+  {
+    "id": "kr-strikeforce-tpc-slim-trolley-3-bolas",
+    "nombre": "KR Strikeforce TPC Slim — trolley 3 bolas",
+    "marca": "KR Strikeforce",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Trolley de tres bolas KR Strikeforce TPC Slim — trolley 3 bolas. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "KR2431"
+    }
+  },
+  {
+    "id": "motiv-apex-venom-shock-limited-edition-bolsa-3-bolas",
+    "nombre": "Motiv Apex Venom Shock Limited Edition — bolsa 3 bolas con hueco para zapatillas",
+    "marca": "Motiv",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Bolsa de tres bolas Motiv Apex Venom Shock Limited Edition — bolsa 3 bolas con hueco para zapatillas, con compartimento separado para las zapatillas. Edición limitada, unidades contadas.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVG3AXVS"
+    }
+  },
+  {
+    "id": "motiv-apex-trolley-3-bolas-midnight-blue",
+    "nombre": "Motiv Apex — trolley 3 bolas Midnight Blue",
+    "marca": "Motiv",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": "motiv-apex-trolley-3-bolas-midnight-blue.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Trolley de tres bolas Motiv Apex — trolley 3 bolas Midnight Blue. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVG3AXMB"
+    }
+  },
+  {
+    "id": "motiv-apex-trolley-3-bolas-tangerine",
+    "nombre": "Motiv Apex — trolley 3 bolas Tangerine",
+    "marca": "Motiv",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": "motiv-apex-trolley-3-bolas-tangerine.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Trolley de tres bolas Motiv Apex — trolley 3 bolas Tangerine. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVG3AXTG"
+    }
+  },
+  {
+    "id": "motiv-vault-trolley-2-bolas-tangerine",
+    "nombre": "Motiv Vault — trolley 2 bolas Tangerine",
+    "marca": "Motiv",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Trolley de dos bolas Motiv Vault — trolley 2 bolas Tangerine. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVG204TG"
+    }
+  },
+  {
+    "id": "storm-rolling-thunder-trolley-2-bolas-black-gold",
+    "nombre": "Storm Rolling Thunder — trolley 2 bolas Black/Gold",
     "marca": "Storm",
     "categoria": "Bolsas",
-    "precio": 249,
+    "precio": null,
     "precioAnterior": null,
     "art": "bag",
-    "badge": "Nuevo",
-    "destacado": true,
-    "stock": "disponible",
-    "descripcion": "Trolley de torneo para tres bolas con ruedas de poliuretano de 5\", asa telescópica y compartimento superior para zapatos hasta la talla 47.",
-    "especificaciones": {
-      "Capacidad": "3 bolas + zapatos",
-      "Ruedas": "5\" poliuretano, rodamiento sellado",
-      "Asa": "Telescópica de aluminio",
-      "Material": "Poliéster 1680D",
-      "Garantía": "3 años del fabricante"
-    }
-  },
-  {
-    "id": "kr-lane-rover-2",
-    "nombre": "KR Lane Rover 2 Bolas",
-    "marca": "KR Strikeforce",
-    "categoria": "Bolsas",
-    "precio": 145,
-    "precioAnterior": 165,
-    "art": "bag",
-    "badge": "Oferta",
-    "destacado": false,
-    "stock": "disponible",
-    "descripcion": "El equilibrio entre capacidad y peso: dos bolas, zapatos y accesorios en un trolley que sigue cabiendo en el maletero.",
-    "especificaciones": {
-      "Capacidad": "2 bolas + zapatos",
-      "Ruedas": "4\" reforzadas",
-      "Asa": "Telescópica de acero",
-      "Material": "Poliéster 600D",
-      "Garantía": "1 año del fabricante"
-    }
-  },
-  {
-    "id": "brunswick-tzone-single",
-    "nombre": "Brunswick TZone 1 Bola",
-    "marca": "Brunswick",
-    "categoria": "Bolsas",
-    "precio": 45,
-    "precioAnterior": null,
-    "art": "bag",
+    "foto": null,
     "badge": null,
     "destacado": false,
     "stock": "disponible",
-    "descripcion": "Bolsa sencilla de hombro con base rígida y bolsillo frontal. La opción práctica para llevar tu bola a la liga del jueves.",
+    "descripcion": "Trolley de dos bolas Storm Rolling Thunder — trolley 2 bolas Black/Gold. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
     "especificaciones": {
-      "Capacidad": "1 bola",
-      "Ruedas": "Sin ruedas (correa de hombro)",
-      "Asa": "Asas reforzadas",
-      "Material": "Poliéster 600D",
-      "Garantía": "1 año del fabricante"
+      "Marca": "Storm",
+      "Referencia": "27130"
     }
   },
   {
-    "id": "vise-wrist-support",
-    "nombre": "Vise Grip Soporte de Muñeca",
+    "id": "storm-streamline-trolley-2-bolas-silver-black",
+    "nombre": "Storm Streamline — trolley 2 bolas Silver/Black",
+    "marca": "Storm",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Trolley de dos bolas Storm Streamline — trolley 2 bolas Silver/Black. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Referencia": "2038"
+    }
+  },
+  {
+    "id": "storm-travel-tote-pro-trolley-3-bolas-blue-black",
+    "nombre": "Storm Travel Tote Pro — trolley 3 bolas Blue/Black",
+    "marca": "Storm",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": "storm-travel-tote-pro-trolley-3-bolas-blue-black.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Trolley de tres bolas Storm Travel Tote Pro — trolley 3 bolas Blue/Black. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Referencia": "3351"
+    }
+  },
+  {
+    "id": "storm-travel-tote-pro-trolley-3-bolas-grey-black",
+    "nombre": "Storm Travel Tote Pro — trolley 3 bolas Grey/Black",
+    "marca": "Storm",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": "storm-travel-tote-pro-trolley-3-bolas-grey-black.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Trolley de tres bolas Storm Travel Tote Pro — trolley 3 bolas Grey/Black. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Referencia": "3350"
+    }
+  },
+  {
+    "id": "storm-travel-tote-pro-trolley-3-bolas-white-teal",
+    "nombre": "Storm Travel Tote Pro — trolley 3 bolas White/Teal",
+    "marca": "Storm",
+    "categoria": "Bolsas",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "bag",
+    "foto": "storm-travel-tote-pro-trolley-3-bolas-white-teal.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Trolley de tres bolas Storm Travel Tote Pro — trolley 3 bolas White/Teal. Ruedas para arrastrarlo por el parking y la pista sin cargar peso encima. Pásate por la tienda y lo ves montado.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Referencia": "3352"
+    }
+  },
+  {
+    "id": "ace-gamuza-de-limpieza-turquesa",
+    "nombre": "Ace — gamuza de limpieza turquesa",
+    "marca": "Ace",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Gamuza de limpieza Ace — gamuza de limpieza turquesa. Retira el aceite de la bola entre tiradas: pásala antes de cada lanzamiento y la bola mantiene la reacción toda la partida.",
+    "especificaciones": {
+      "Marca": "Ace",
+      "Referencia": "ACESHAMTEAL"
+    }
+  },
+  {
+    "id": "ace-gamuza-de-limpieza-verde",
+    "nombre": "Ace — gamuza de limpieza verde",
+    "marca": "Ace",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Gamuza de limpieza Ace — gamuza de limpieza verde. Retira el aceite de la bola entre tiradas: pásala antes de cada lanzamiento y la bola mantiene la reacción toda la partida.",
+    "especificaciones": {
+      "Marca": "Ace",
+      "Referencia": "ACESHAMGREEN"
+    }
+  },
+  {
+    "id": "dexter-s10-suela-de-fieltro-gris-maximo-deslizamient",
+    "nombre": "Dexter S10 — suela de fieltro gris (máximo deslizamiento)",
+    "marca": "Dexter",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Suela de recambio Dexter S10 — suela de fieltro gris (máximo deslizamiento). Para zapatillas Dexter de suela intercambiable; cámbiala según lo seco o deslizante que esté el approach.",
+    "especificaciones": {
+      "Marca": "Dexter",
+      "Referencia": "PD673"
+    }
+  },
+  {
+    "id": "dexter-s12-black-ice-suela-de-recambio",
+    "nombre": "Dexter S12 Black Ice — suela de recambio",
+    "marca": "Dexter",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Suela de recambio Dexter S12 Black Ice — suela de recambio. Para zapatillas Dexter de suela intercambiable; cámbiala según lo seco o deslizante que esté el approach.",
+    "especificaciones": {
+      "Marca": "Dexter",
+      "Referencia": "PD826"
+    }
+  },
+  {
+    "id": "genesis-trophy-soporte-de-bola-natural",
+    "nombre": "Genesis Trophy — soporte de bola natural",
+    "marca": "Genesis",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Genesis Trophy — soporte de bola natural. Para exponer la bola en casa o en la tienda sin que ruede.",
+    "especificaciones": {
+      "Marca": "Genesis",
+      "Referencia": "GENBALLCUP-GEN"
+    }
+  },
+  {
+    "id": "genesis-trophy-soporte-de-bola-nogal",
+    "nombre": "Genesis Trophy — soporte de bola nogal",
+    "marca": "Genesis",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Genesis Trophy — soporte de bola nogal. Para exponer la bola en casa o en la tienda sin que ruede.",
+    "especificaciones": {
+      "Marca": "Genesis",
+      "Referencia": "GENBALLCUP-CHP"
+    }
+  },
+  {
+    "id": "kr-strikeforce-pro-force-positioner-guante-talla-s",
+    "nombre": "KR Strikeforce Pro Force Positioner — guante talla S",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-pro-force-positioner-guante-talla-s.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Guante de bolos KR Strikeforce Pro Force Positioner — guante talla S. Fija la muñeca y la posición de la mano para que la salida sea siempre la misma.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A905-RHS"
+    }
+  },
+  {
+    "id": "kr-strikeforce-pro-force-positioner-guante-talla-xl",
+    "nombre": "KR Strikeforce Pro Force Positioner — guante talla XL",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-pro-force-positioner-guante-talla-xl.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Guante de bolos KR Strikeforce Pro Force Positioner — guante talla XL. Fija la muñeca y la posición de la mano para que la salida sea siempre la misma.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A905-RHX"
+    }
+  },
+  {
+    "id": "kr-strikeforce-pure-slide-polvo-de-deslizamiento",
+    "nombre": "KR Strikeforce Pure Slide — polvo de deslizamiento",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-pure-slide-polvo-de-deslizamiento.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "KR Strikeforce Pure Slide — polvo de deslizamiento. Prepara la suela para que el deslizamiento sea el mismo en cualquier bolera.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A316-EA"
+    }
+  },
+  {
+    "id": "kr-strikeforce-sure-fit-cinta-blanca-1-30-uds",
+    "nombre": "KR Strikeforce Sure Fit — cinta blanca 1\" (30 uds)",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-sure-fit-cinta-blanca-1-30-uds.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre KR Strikeforce Sure Fit — cinta blanca 1\" (30 uds). Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A012-EACH"
+    }
+  },
+  {
+    "id": "kr-strikeforce-sure-fit-cinta-blanca-1-rollo-100-uds",
+    "nombre": "KR Strikeforce Sure Fit — cinta blanca 1\" (rollo 100 uds)",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-sure-fit-cinta-blanca-1-rollo-100-uds.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre KR Strikeforce Sure Fit — cinta blanca 1\" (rollo 100 uds). Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A012-100"
+    }
+  },
+  {
+    "id": "kr-strikeforce-sure-fit-cinta-blanca-3-4-30-uds",
+    "nombre": "KR Strikeforce Sure Fit — cinta blanca 3/4\" (30 uds)",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-sure-fit-cinta-blanca-3-4-30-uds.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre KR Strikeforce Sure Fit — cinta blanca 3/4\" (30 uds). Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A017-EACH"
+    }
+  },
+  {
+    "id": "kr-strikeforce-sure-fit-cinta-blanca-3-4-rollo-100-u",
+    "nombre": "KR Strikeforce Sure Fit — cinta blanca 3/4\" (rollo 100 uds)",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-sure-fit-cinta-blanca-3-4-rollo-100-u.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre KR Strikeforce Sure Fit — cinta blanca 3/4\" (rollo 100 uds). Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A017-100"
+    }
+  },
+  {
+    "id": "kr-strikeforce-sure-fit-cinta-blanca-3-4-rollo-500-u",
+    "nombre": "KR Strikeforce Sure Fit — cinta blanca 3/4\" (rollo 500 uds)",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-sure-fit-cinta-blanca-3-4-rollo-500-u.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre KR Strikeforce Sure Fit — cinta blanca 3/4\" (rollo 500 uds). Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A017-500"
+    }
+  },
+  {
+    "id": "kr-strikeforce-sure-fit-cinta-negra-1-30-uds",
+    "nombre": "KR Strikeforce Sure Fit — cinta negra 1\" (30 uds)",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-sure-fit-cinta-negra-1-30-uds.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre KR Strikeforce Sure Fit — cinta negra 1\" (30 uds). Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A011-EACH"
+    }
+  },
+  {
+    "id": "kr-strikeforce-sure-fit-cinta-negra-3-4-30-uds",
+    "nombre": "KR Strikeforce Sure Fit — cinta negra 3/4\" (30 uds)",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-sure-fit-cinta-negra-3-4-30-uds.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre KR Strikeforce Sure Fit — cinta negra 3/4\" (30 uds). Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A016-EACH"
+    }
+  },
+  {
+    "id": "kr-strikeforce-cuter-de-biselado",
+    "nombre": "KR Strikeforce — cúter de biselado",
+    "marca": "KR Strikeforce",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "kr-strikeforce-cuter-de-biselado.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "KR Strikeforce — cúter de biselado. Herramienta de pro shop: la usamos en el taller y también la vendemos para que la lleves en la bolsa.",
+    "especificaciones": {
+      "Marca": "KR Strikeforce",
+      "Referencia": "A068-EA"
+    }
+  },
+  {
+    "id": "master-skin-patch-protector-de-piel-1-4-oz",
+    "nombre": "Master Skin Patch — protector de piel 1/4 oz",
+    "marca": "Master",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "master-skin-patch-protector-de-piel-1-4-oz.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Master Skin Patch — protector de piel 1/4 oz. Protege y repara la piel del pulgar y los dedos cuando aprietan muchas tiradas seguidas.",
+    "especificaciones": {
+      "Marca": "Master",
+      "Referencia": "M154D-EACH"
+    }
+  },
+  {
+    "id": "motiv-flex-tape-gris-salida-media",
+    "nombre": "Motiv Flex Tape gris — salida media",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-flex-tape-gris-salida-media.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre Motiv Flex Tape gris — salida media. Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSFLEXG"
+    }
+  },
+  {
+    "id": "motiv-flex-tape-naranja-salida-lenta",
+    "nombre": "Motiv Flex Tape naranja — salida lenta",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-flex-tape-naranja-salida-lenta.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre Motiv Flex Tape naranja — salida lenta. Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSFLEXO"
+    }
+  },
+  {
+    "id": "motiv-flex-tape-negra-salida-rapida",
+    "nombre": "Motiv Flex Tape negra — salida rápida",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-flex-tape-negra-salida-rapida.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Cinta de agarre Motiv Flex Tape negra — salida rápida. Se pega dentro del agujero del pulgar para ajustar el hueco y controlar la salida de la mano. Te enseñamos a colocarla en tienda.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSFLEXK"
+    }
+  },
+  {
+    "id": "motiv-grip-disk-apex-jackal-disco-de-agarre",
+    "nombre": "Motiv Grip Disk Apex Jackal — disco de agarre",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-grip-disk-apex-jackal-disco-de-agarre.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Accesorio de agarre Motiv Grip Disk Apex Jackal — disco de agarre. Mantiene la mano seca y el agarre constante desde el primer cuadro hasta el último.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSDGJAX"
+    }
+  },
+  {
+    "id": "motiv-grip-disk-black-orange-disco-de-agarre",
+    "nombre": "Motiv Grip Disk Black/Orange — disco de agarre",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-grip-disk-black-orange-disco-de-agarre.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Accesorio de agarre Motiv Grip Disk Black/Orange — disco de agarre. Mantiene la mano seca y el agarre constante desde el primer cuadro hasta el último.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSDGMKO"
+    }
+  },
+  {
+    "id": "motiv-grip-disk-jackal-white-disco-de-agarre",
+    "nombre": "Motiv Grip Disk Jackal White — disco de agarre",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-grip-disk-jackal-white-disco-de-agarre.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Accesorio de agarre Motiv Grip Disk Jackal White — disco de agarre. Mantiene la mano seca y el agarre constante desde el primer cuadro hasta el último.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSDGJAW"
+    }
+  },
+  {
+    "id": "motiv-gripshift-bolsa-de-resina-black-orange",
+    "nombre": "Motiv Gripshift — bolsa de resina Black/Orange",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-gripshift-bolsa-de-resina-black-orange.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Motiv Gripshift — bolsa de resina Black/Orange. Resina en polvo para secar la mano sin ensuciar la bola.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSGSRKO"
+    }
+  },
+  {
+    "id": "motiv-plush-grip-ball-black-orange-pelota-de-agarre",
+    "nombre": "Motiv Plush Grip Ball Black/Orange — pelota de agarre",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-plush-grip-ball-black-orange-pelota-de-agarre.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Accesorio de agarre Motiv Plush Grip Ball Black/Orange — pelota de agarre. Mantiene la mano seca y el agarre constante desde el primer cuadro hasta el último.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSGSPKO"
+    }
+  },
+  {
+    "id": "motiv-power-gel-cleaner-limpiador-473-ml",
+    "nombre": "Motiv Power Gel Cleaner — limpiador 473 ml",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-power-gel-cleaner-limpiador-473-ml.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Producto de mantenimiento Motiv Power Gel Cleaner — limpiador 473 ml. Mantiene la bola limpia y la reacción estable entre engrases de pista.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVPGC16"
+    }
+  },
+  {
+    "id": "motiv-power-gel-scuff-abrasivo-473-ml",
+    "nombre": "Motiv Power Gel Scuff — abrasivo 473 ml",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-power-gel-scuff-abrasivo-473-ml.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Producto de mantenimiento Motiv Power Gel Scuff — abrasivo 473 ml. Mantiene la bola limpia y la reacción estable entre engrases de pista.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVPGS16"
+    }
+  },
+  {
+    "id": "motiv-power-gel-shine-abrillantador-473-ml",
+    "nombre": "Motiv Power Gel Shine — abrillantador 473 ml",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-power-gel-shine-abrillantador-473-ml.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Producto de mantenimiento Motiv Power Gel Shine — abrillantador 473 ml. Mantiene la bola limpia y la reacción estable entre engrases de pista.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVPGSN16"
+    }
+  },
+  {
+    "id": "motiv-power-puck-goma-limpiadora-de-bola",
+    "nombre": "Motiv Power Puck — goma limpiadora de bola",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-power-puck-goma-limpiadora-de-bola.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Producto de mantenimiento Motiv Power Puck — goma limpiadora de bola. Mantiene la bola limpia y la reacción estable entre engrases de pista.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSBPBCE"
+    }
+  },
+  {
+    "id": "motiv-shammy-disk-orange-gamuza-de-disco",
+    "nombre": "Motiv Shammy Disk Orange — gamuza de disco",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-shammy-disk-orange-gamuza-de-disco.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Gamuza de limpieza Motiv Shammy Disk Orange — gamuza de disco. Retira el aceite de la bola entre tiradas: pásala antes de cada lanzamiento y la bola mantiene la reacción toda la partida.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSDSORA"
+    }
+  },
+  {
+    "id": "motiv-soporte-de-bola-black-silver",
+    "nombre": "Motiv — soporte de bola Black/Silver",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-soporte-de-bola-black-silver.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Motiv — soporte de bola Black/Silver. Para exponer la bola en casa o en la tienda sin que ruede.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSCUPKS"
+    }
+  },
+  {
+    "id": "motiv-soporte-de-bola-orange-black",
+    "nombre": "Motiv — soporte de bola Orange/Black",
+    "marca": "Motiv",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "motiv-soporte-de-bola-orange-black.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Motiv — soporte de bola Orange/Black. Para exponer la bola en casa o en la tienda sin que ruede.",
+    "especificaciones": {
+      "Marca": "Motiv",
+      "Referencia": "MTVSCUPOR"
+    }
+  },
+  {
+    "id": "roto-grip-gremlin-gamuza-de-limpieza-morada",
+    "nombre": "Roto Grip Gremlin — gamuza de limpieza morada",
+    "marca": "Roto Grip",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Gamuza de limpieza Roto Grip Gremlin — gamuza de limpieza morada. Retira el aceite de la bola entre tiradas: pásala antes de cada lanzamiento y la bola mantiene la reacción toda la partida.",
+    "especificaciones": {
+      "Marca": "Roto Grip",
+      "Referencia": "SACRG901GR"
+    }
+  },
+  {
+    "id": "sss-ball-activator-reactivador-de-bola-0-5-l",
+    "nombre": "SSS Ball Activator — reactivador de bola 0,5 l",
+    "marca": "SSS",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Producto de mantenimiento SSS Ball Activator — reactivador de bola 0,5 l. Mantiene la bola limpia y la reacción estable entre engrases de pista.",
+    "especificaciones": {
+      "Marca": "SSS",
+      "Referencia": "SSS-10317-050"
+    }
+  },
+  {
+    "id": "storm-xtra-grip-negra-munequera-talla-s",
+    "nombre": "Storm Xtra-Grip negra — muñequera talla S",
+    "marca": "Storm",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "storm-xtra-grip-negra-munequera-talla-s.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Muñequera Storm Xtra-Grip negra — muñequera talla S. Bloquea la muñeca y evita que la mano se venza al soltar la bola. Ajuste regulable.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Referencia": "AC110BKRS"
+    }
+  },
+  {
+    "id": "storm-xtra-grip-negra-munequera-talla-xl",
+    "nombre": "Storm Xtra-Grip negra — muñequera talla XL",
+    "marca": "Storm",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "storm-xtra-grip-negra-munequera-talla-xl.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Muñequera Storm Xtra-Grip negra — muñequera talla XL. Bloquea la muñeca y evita que la mano se venza al soltar la bola. Ajuste regulable.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Referencia": "AC110BKRXL"
+    }
+  },
+  {
+    "id": "storm-xtra-grip-negra-munequera-talla-l",
+    "nombre": "Storm Xtra-Grip+ negra — muñequera talla L",
+    "marca": "Storm",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "storm-xtra-grip-negra-munequera-talla-l.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Muñequera Storm Xtra-Grip+ negra — muñequera talla L. Bloquea la muñeca y evita que la mano se venza al soltar la bola. Ajuste regulable.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Referencia": "AC120PBRL"
+    }
+  },
+  {
+    "id": "storm-cubrezapatillas-talla-l",
+    "nombre": "Storm — cubrezapatillas talla L",
+    "marca": "Storm",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "storm-cubrezapatillas-talla-l.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Storm — cubrezapatillas talla L. Se pone sobre la zapatilla para salir de la pista sin pisar agua ni suciedad y volver a deslizar igual.",
+    "especificaciones": {
+      "Marca": "Storm",
+      "Referencia": "ACMSSCL"
+    }
+  },
+  {
+    "id": "strikeby-desengrasante-en-espuma-200-ml",
+    "nombre": "Strikeby — desengrasante en espuma 200 ml",
+    "marca": "Strikeby",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "strikeby-desengrasante-en-espuma-200-ml.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Producto de mantenimiento Strikeby — desengrasante en espuma 200 ml. Mantiene la bola limpia y la reacción estable entre engrases de pista.",
+    "especificaciones": {
+      "Marca": "Strikeby",
+      "Referencia": "STRIKEBY-MOUSSE-200"
+    }
+  },
+  {
+    "id": "strikeby-desengrasante-en-gel-250-ml",
+    "nombre": "Strikeby — desengrasante en gel 250 ml",
+    "marca": "Strikeby",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "strikeby-desengrasante-en-gel-250-ml.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Producto de mantenimiento Strikeby — desengrasante en gel 250 ml. Mantiene la bola limpia y la reacción estable entre engrases de pista.",
+    "especificaciones": {
+      "Marca": "Strikeby",
+      "Referencia": "STRIKEBY-GEL-250"
+    }
+  },
+  {
+    "id": "strikeby-desengrasante-en-spray-250-ml",
+    "nombre": "Strikeby — desengrasante en spray 250 ml",
+    "marca": "Strikeby",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "strikeby-desengrasante-en-spray-250-ml.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Producto de mantenimiento Strikeby — desengrasante en spray 250 ml. Mantiene la bola limpia y la reacción estable entre engrases de pista.",
+    "especificaciones": {
+      "Marca": "Strikeby",
+      "Referencia": "STRIKEBY-SPRAY-250"
+    }
+  },
+  {
+    "id": "strikeby-gamuza-kr-strikeforce-17-cm",
+    "nombre": "Strikeby — gamuza KR Strikeforce 17 cm",
+    "marca": "Strikeby",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": null,
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Gamuza de limpieza Strikeby — gamuza KR Strikeforce 17 cm. Retira el aceite de la bola entre tiradas: pásala antes de cada lanzamiento y la bola mantiene la reacción toda la partida.",
+    "especificaciones": {
+      "Marca": "Strikeby",
+      "Referencia": "STRIKEBY-17CM"
+    }
+  },
+  {
+    "id": "turbo-grip-it-7-gamuza-de-limpieza-electric",
+    "nombre": "Turbo Grip It 7\" — gamuza de limpieza Electric",
+    "marca": "Turbo Grip",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "turbo-grip-it-7-gamuza-de-limpieza-electric.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Gamuza de limpieza Turbo Grip It 7\" — gamuza de limpieza Electric. Retira el aceite de la bola entre tiradas: pásala antes de cada lanzamiento y la bola mantiene la reacción toda la partida.",
+    "especificaciones": {
+      "Marca": "Turbo Grip",
+      "Referencia": "260-09-8267"
+    }
+  },
+  {
+    "id": "turbo-grip-it-7-gamuza-de-limpieza-red-black",
+    "nombre": "Turbo Grip It 7\" — gamuza de limpieza Red/Black",
+    "marca": "Turbo Grip",
+    "categoria": "Accesorios",
+    "precio": null,
+    "precioAnterior": null,
+    "art": "care",
+    "foto": "turbo-grip-it-7-gamuza-de-limpieza-red-black.jpg",
+    "badge": null,
+    "destacado": false,
+    "stock": "disponible",
+    "descripcion": "Gamuza de limpieza Turbo Grip It 7\" — gamuza de limpieza Red/Black. Retira el aceite de la bola entre tiradas: pásala antes de cada lanzamiento y la bola mantiene la reacción toda la partida.",
+    "especificaciones": {
+      "Marca": "Turbo Grip",
+      "Referencia": "260-09-8268"
+    }
+  },
+  {
+    "id": "vise-it-tool-llave-de-insertos",
+    "nombre": "Vise It Tool — llave de insertos",
     "marca": "Vise",
     "categoria": "Accesorios",
-    "precio": 59,
-    "precioAnterior": null,
-    "art": "wrist",
-    "badge": null,
-    "destacado": true,
-    "stock": "disponible",
-    "descripcion": "Soporte metálico ajustable que fija la muñeca y aumenta las revoluciones sin forzar el antebrazo. Se regula en tres ejes.",
-    "especificaciones": {
-      "Mano": "Derecha o izquierda",
-      "Ajuste": "Muñeca, palma y dedos",
-      "Material": "Aluminio con forro de neopreno",
-      "Tallas": "S, M y L",
-      "Uso recomendado": "Jugadores de liga y competición"
-    }
-  },
-  {
-    "id": "turbo-quad-grips",
-    "nombre": "Turbo Quad Grips (pack 10)",
-    "marca": "Turbo",
-    "categoria": "Accesorios",
-    "precio": 19.9,
+    "precio": 22.0,
     "precioAnterior": null,
     "art": "care",
+    "foto": null,
     "badge": null,
     "destacado": false,
     "stock": "disponible",
-    "descripcion": "Insertos de silicona para los agujeros de los dedos. Mejoran el agarre y reducen la presión en la articulación al soltar la bola.",
+    "descripcion": "Vise It Tool — llave de insertos. Herramienta de pro shop: la usamos en el taller y también la vendemos para que la lleves en la bolsa.",
     "especificaciones": {
-      "Contenido": "10 insertos",
-      "Medidas": "5/8\" a 1\" (indicar al pedir)",
-      "Material": "Silicona",
-      "Instalación": "Gratis en el taller con tu compra",
-      "Compatibilidad": "Agujeros estándar perforados"
+      "Marca": "Vise"
     }
   },
   {
-    "id": "storm-rough-buff",
-    "nombre": "Storm Rough Buff Shammy",
-    "marca": "Storm",
+    "id": "piedra-de-deslizamiento-para-suela",
+    "nombre": "Piedra de deslizamiento para suela",
+    "marca": "XTM Bowling",
     "categoria": "Accesorios",
-    "precio": 21,
+    "precio": 11.0,
     "precioAnterior": null,
     "art": "care",
+    "foto": null,
     "badge": null,
     "destacado": false,
     "stock": "disponible",
-    "descripcion": "Paño de piel que retira el aceite de la bola entre tiradas. Mantiene la reacción constante durante toda la serie.",
+    "descripcion": "Piedra de deslizamiento para suela. Prepara la suela para que el deslizamiento sea el mismo en cualquier bolera.",
     "especificaciones": {
-      "Material": "Piel curtida",
-      "Medidas": "20 x 20 cm",
-      "Uso": "Limpieza en seco entre tiradas",
-      "Cuidado": "Enjuagar con agua tibia, secar al aire",
-      "Homologación": "Permitido en competición USBC"
+      "Marca": "XTM Bowling"
     }
   },
   {
-    "id": "monster-tape",
-    "nombre": "Monster Tape (40 piezas)",
-    "marca": "Turbo",
+    "id": "soporte-de-pared-deluxe-para-bola",
+    "nombre": "Soporte de pared Deluxe para bola",
+    "marca": "XTM Bowling",
     "categoria": "Accesorios",
-    "precio": 16,
+    "precio": null,
     "precioAnterior": null,
     "art": "care",
+    "foto": "soporte-de-pared-deluxe-para-bola.jpg",
     "badge": null,
     "destacado": false,
     "stock": "disponible",
-    "descripcion": "Cinta texturizada para ajustar el calce del pulgar. Imprescindible cuando la mano cambia de volumen entre invierno y verano.",
+    "descripcion": "Soporte de pared Deluxe para bola. Para exponer la bola en casa o en la tienda sin que ruede.",
     "especificaciones": {
-      "Contenido": "40 piezas precortadas",
-      "Ancho": "3/4\"",
-      "Color": "Negro (texturizada)",
-      "Uso": "Interior del agujero del pulgar",
-      "Compatibilidad": "Cualquier bola perforada"
-    }
-  },
-  {
-    "id": "ebonite-magic-shine",
-    "nombre": "Ebonite Magic Shine 946 ml",
-    "marca": "Ebonite",
-    "categoria": "Accesorios",
-    "precio": 29,
-    "precioAnterior": 34,
-    "art": "care",
-    "badge": "Oferta",
-    "destacado": false,
-    "stock": "agotado",
-    "descripcion": "Limpiador y pulidor homologado para uso en competición. Retira el aceite acumulado y devuelve el brillo de fábrica a la cobertura.",
-    "especificaciones": {
-      "Contenido": "946 ml (32 oz)",
-      "Tipo": "Limpiador y pulidor",
-      "Uso": "Después de cada serie",
-      "Homologación": "USBC, dentro y fuera de competición",
-      "Rendimiento": "Unas 60 aplicaciones"
+      "Marca": "XTM Bowling",
+      "Referencia": "ACDLXBCRG"
     }
   }
 ]

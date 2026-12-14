@@ -87,7 +87,7 @@
 
   function configurarRango() {
     var maximo = productos.reduce(function (max, p) {
-      return Math.max(max, p.precio);
+      return p.precio == null ? max : Math.max(max, p.precio);
     }, 0);
     var techo = Math.ceil(maximo / 10) * 10;
 
@@ -107,7 +107,7 @@
     var visibles = productos.filter(function (p) {
       if (categorias.length && categorias.indexOf(p.categoria) === -1) return false;
       if (marcas.length && marcas.indexOf(p.marca) === -1) return false;
-      if (p.precio > tope) return false;
+      if (p.precio != null && p.precio > tope) return false;
       if (el.soloStock.checked && p.stock === "agotado") return false;
       if (texto) {
         var buscable = (p.nombre + " " + p.marca + " " + p.categoria).toLowerCase();
@@ -121,11 +121,19 @@
     sincronizarURL(categorias, marcas, texto);
   }
 
+  /* Los productos sin PVP publicado se ordenan siempre al final. */
+  function conPrecio(a, b, diferencia) {
+    if (a.precio == null && b.precio == null) return 0;
+    if (a.precio == null) return 1;
+    if (b.precio == null) return -1;
+    return diferencia;
+  }
+
   function ordenar(lista, criterio) {
     if (criterio === "precio-asc") {
-      lista.sort(function (a, b) { return a.precio - b.precio; });
+      lista.sort(function (a, b) { return conPrecio(a, b, a.precio - b.precio); });
     } else if (criterio === "precio-desc") {
-      lista.sort(function (a, b) { return b.precio - a.precio; });
+      lista.sort(function (a, b) { return conPrecio(a, b, b.precio - a.precio); });
     } else if (criterio === "nombre") {
       lista.sort(function (a, b) { return a.nombre.localeCompare(b.nombre, "es"); });
     } else {
@@ -135,7 +143,8 @@
         var ca = ORDEN_CATEGORIAS.indexOf(a.categoria);
         var cb = ORDEN_CATEGORIAS.indexOf(b.categoria);
         if (ca !== cb) return ca - cb;
-        return b.precio - a.precio;
+        if (!!XTM.tieneFoto(b) !== !!XTM.tieneFoto(a)) return XTM.tieneFoto(b) ? 1 : -1;
+        return conPrecio(a, b, b.precio - a.precio);
       });
     }
   }
@@ -178,10 +187,9 @@
     var img = document.getElementById("modal-img");
     img.src = XTM.ilustracion(p);
     img.alt = p.nombre;
+    img.parentNode.classList.toggle("modal__media--foto", XTM.tieneFoto(p));
 
-    document.getElementById("modal-price").innerHTML = p.precioAnterior
-      ? '<span class="is-sale">' + XTM.precio(p.precio) + "</span><del>" + XTM.precio(p.precioAnterior) + "</del>"
-      : "<span>" + XTM.precio(p.precio) + "</span>";
+    document.getElementById("modal-price").innerHTML = XTM.precioHTML(p);
 
     var stockEl = document.getElementById("modal-stock");
     stockEl.textContent = info.texto;

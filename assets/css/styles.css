@@ -818,6 +818,21 @@ h4 {
   transition: transform 0.5s ease;
 }
 
+/* Las fotos de catálogo llegan recortadas al producto: menos aire que las
+   ilustraciones y fondo blanco, que es como las publican las marcas. */
+.card__media--foto {
+  background: #fff;
+}
+
+.card__media--foto img {
+  padding: 6%;
+}
+
+.precio-consulta {
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
 .card:hover .card__media img {
   transform: scale(1.06);
 }
@@ -947,6 +962,10 @@ h4 {
   font-size: 20px;
   line-height: 1;
   z-index: 2;
+}
+
+.modal__media--foto {
+  background: #fff;
 }
 
 .modal__media {

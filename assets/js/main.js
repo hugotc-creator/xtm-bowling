@@ -23,8 +23,21 @@
   /** Formatea un precio: 209 -> "209 €", 19.9 -> "19,90 €". */
   function precio(valor) {
     var n = Number(valor);
-    if (!isFinite(n)) return "";
+    if (valor == null || !isFinite(n)) return "";
     return (Number.isInteger(n) ? eurEntero : eurDecimal).format(n);
+  }
+
+  var SIN_PRECIO = "Consultar en tienda";
+
+  /** HTML del precio de un producto, con el aviso cuando aún no hay PVP. */
+  function precioHTML(p) {
+    if (p.precio == null) {
+      return '<span class="precio-consulta">' + SIN_PRECIO + "</span>";
+    }
+    if (p.precioAnterior) {
+      return '<span class="is-sale">' + precio(p.precio) + "</span><del>" + precio(p.precioAnterior) + "</del>";
+    }
+    return "<span>" + precio(p.precio) + "</span>";
   }
 
   /** Escapa texto antes de inyectarlo en HTML. */
@@ -51,17 +64,31 @@
      inesperado en productos.json no puede acabar convertido en una ruta rara. */
   var ILUSTRACIONES = ["ball", "shoe", "bag", "wrist", "care", "pins"];
 
+  /* Las fotos oficiales viven en assets/img/productos/. Solo se acepta un nombre
+     de archivo simple, así un valor raro en productos.json no sale de esa carpeta. */
+  var NOMBRE_FOTO = /^[a-z0-9][a-z0-9-]{0,60}\.(png|jpg|webp)$/;
+
   function ilustracion(producto) {
+    if (producto && typeof producto.foto === "string" && NOMBRE_FOTO.test(producto.foto)) {
+      return "assets/img/productos/" + producto.foto;
+    }
     var clave = producto && producto.art;
     if (ILUSTRACIONES.indexOf(clave) === -1) clave = "ball";
     return "assets/img/art-" + clave + ".svg";
+  }
+
+  /** true si el producto se muestra con foto de catálogo y no con ilustración. */
+  function tieneFoto(producto) {
+    return !!(producto && typeof producto.foto === "string" && NOMBRE_FOTO.test(producto.foto));
   }
 
   /** Enlace de WhatsApp con el producto ya escrito en el mensaje. */
   function whatsapp(producto) {
     var base = "https://wa.me/" + WHATSAPP;
     if (!producto) return base;
-    var texto = "Hola, me interesa el " + producto.nombre + " (" + precio(producto.precio) + ").";
+    var texto = producto.precio == null
+      ? "Hola, me interesa el " + producto.nombre + ". ¿Qué precio tiene?"
+      : "Hola, me interesa el " + producto.nombre + " (" + precio(producto.precio) + ").";
     return base + "?text=" + encodeURIComponent(texto);
   }
 
@@ -77,12 +104,10 @@
         '">' + esc(p.badge) + "</span>"
       : "";
 
-    var precios = p.precioAnterior
-      ? '<span class="is-sale">' + precio(p.precio) + "</span><del>" + precio(p.precioAnterior) + "</del>"
-      : "<span>" + precio(p.precio) + "</span>";
+    var precios = precioHTML(p);
 
     var cuerpo =
-      '<span class="card__media">' +
+      '<span class="card__media' + (tieneFoto(p) ? " card__media--foto" : "") + '">' +
         '<img src="' + esc(ilustracion(p)) + '" alt="' + esc(p.nombre) + '"' +
           ' width="400" height="400" loading="lazy">' +
         etiqueta +
@@ -167,9 +192,12 @@
   window.XTM = {
     WHATSAPP: WHATSAPP,
     precio: precio,
+    precioHTML: precioHTML,
+    SIN_PRECIO: SIN_PRECIO,
     esc: esc,
     stock: stock,
     ilustracion: ilustracion,
+    tieneFoto: tieneFoto,
     whatsapp: whatsapp,
     tarjeta: tarjeta,
     cargarProductos: cargarProductos

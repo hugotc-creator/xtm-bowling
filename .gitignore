@@ -1,3 +1,7 @@
 .DS_Store
 *.log
 node_modules/
+
+# El inventario lleva precios de compra: no se publica
+INVENTARIO.xlsx
+*.xlsx
