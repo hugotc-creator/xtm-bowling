@@ -179,6 +179,15 @@ h4 {
   transition: color 0.2s, border-color 0.2s;
 }
 
+.text-link--light {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.text-link--light:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
 .text-link:hover {
   color: var(--red);
   border-color: var(--red);
@@ -419,17 +428,39 @@ h4 {
 .hero__scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    100deg,
-    rgba(5, 16, 31, 0.88) 0%,
-    rgba(5, 16, 31, 0.55) 48%,
-    rgba(5, 16, 31, 0.15) 100%
-  );
+  /* Dos capas: una lateral para el bloque de texto y otra inferior, porque
+     sobre foto el contraste del párrafo se quedaba justo. */
+  background:
+    linear-gradient(
+      0deg,
+      rgba(5, 16, 31, 0.6) 0%,
+      rgba(5, 16, 31, 0.1) 45%
+    ),
+    linear-gradient(
+      100deg,
+      rgba(5, 16, 31, 0.92) 0%,
+      rgba(5, 16, 31, 0.68) 42%,
+      rgba(5, 16, 31, 0.2) 100%
+    );
+}
+
+.hero--short {
+  min-height: 420px;
+}
+
+.hero--short .hero__inner {
+  padding-block: 72px 56px;
+}
+
+.hero--short h1 {
+  font-size: clamp(32px, 5vw, 58px);
 }
 
 .hero__inner {
   position: relative;
-  padding: 96px 0 72px;
+  /* padding-block, no el atajo: .hero__inner también es .wrap y el atajo
+     anularía su padding lateral dejando el texto pegado al borde. */
+  padding-block: 96px 72px;
 }
 
 .hero__content {
@@ -619,6 +650,22 @@ h4 {
   border: 1px solid var(--line);
 }
 
+.services--3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 900px) {
+  .services--3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .services--3 {
+    grid-template-columns: 1fr;
+  }
+}
+
 .service {
   background: #fff;
   padding: 32px 28px;
@@ -641,6 +688,131 @@ h4 {
   margin: 0;
   color: var(--ink-soft);
   font-size: 14px;
+}
+
+
+/* Comparativa bola de alquiler / bola propia, dentro de una banda editorial */
+.compare {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  margin: 4px 0 30px;
+}
+
+.compare__col {
+  background: var(--navy);
+  padding: 22px 20px;
+}
+
+.compare__col--good {
+  background: var(--navy-deep);
+}
+
+.compare__col h3 {
+  font-family: var(--display);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin: 0 0 14px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.compare__col--good h3 {
+  color: #fff;
+}
+
+.compare__col ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.compare__col li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 9px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.compare__col li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.compare__col--good li {
+  color: #fff;
+}
+
+.compare__col--good li::before {
+  content: "+";
+  color: var(--red);
+  font-weight: 700;
+}
+
+/* Listado de marcas de la tienda */
+.marcas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.marcas li {
+  flex: 1 1 180px;
+  background: #fff;
+  padding: 24px 18px;
+  text-align: center;
+  font-family: var(--display);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+/* Titular y párrafos de las páginas de texto */
+.titular {
+  font-size: clamp(26px, 3.4vw, 40px);
+  margin: 10px 0 24px;
+}
+
+.parrafo-guia {
+  font-size: 16px;
+  color: var(--ink-soft);
+  max-width: 62ch;
+  margin: 0 0 18px;
+}
+
+/* Preguntas frecuentes */
+.faq {
+  margin: 28px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.faq dt {
+  font-family: var(--display);
+  font-size: 17px;
+  font-weight: 700;
+  padding: 24px 0 8px;
+  color: var(--navy);
+}
+
+.faq dd {
+  margin: 0 0 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink-soft);
+  max-width: 62ch;
 }
 
 /* 7. Catálogo ------------------------------------------------------------- */
@@ -1442,6 +1614,21 @@ h4 {
 
   .editorial__media {
     min-height: 280px;
+  }
+
+  /* En móvil la foto va siempre arriba, también en las bandas invertidas. */
+  .editorial--reverse .editorial__media {
+    order: -1;
+  }
+
+  .compare {
+    grid-template-columns: 1fr;
+  }
+
+  .marcas li {
+    flex-basis: 140px;
+    padding: 18px 12px;
+    font-size: 13px;
   }
 
   .modal__media {

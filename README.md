@@ -23,6 +23,16 @@ assets/js/ubicacion.js Marca el día de hoy y calcula si está abierto (hora de 
 assets/img/*.svg      Ilustraciones propias (sin dependencias externas)
 ```
 
+### Páginas
+
+| Página           | Para qué está                                                        |
+| ---------------- | -------------------------------------------------------------------- |
+| `index.html`     | Portada. Gira alrededor de «una bola bien hecha cambia tu juego»       |
+| `taller.html`    | El argumento largo: por qué importa el ajuste, proceso, servicios, FAQ |
+| `catalogo.html`  | Catálogo con filtros, búsqueda y ficha en modal                        |
+| `ubicacion.html` | Dirección, horarios y mapa bajo demanda                                |
+| `aviso-legal.html`, `privacidad.html`, `404.html` | Legales y error                     |
+
 ## Ver el sitio en local
 
 El catálogo se carga con `fetch`, así que hay que servirlo por HTTP (abrir el archivo
@@ -73,6 +83,13 @@ La columna `Precio Unit.` del Excel **no se publica**: son precios de compra
 (MOTIV POWER PUCK 0,70 €, KR PURE SLIDE 1,98 €), y sacarlos a la web dejaría los
 márgenes a la vista. Para publicar un precio, pon el número en `precio` dentro de
 `data/productos.json`.
+
+### Fotos de ambiente
+
+Las fotos de pista, bolos y zapatillas están en `assets/img/fotos/` y son todas
+**CC0 1.0 (dominio público)**, localizadas con Openverse filtrando por esa licencia:
+uso comercial permitido, sin atribución obligatoria. El origen de cada una queda
+anotado en [`assets/img/fotos/CREDITOS.md`](assets/img/fotos/CREDITOS.md).
 
 ### Fotos de producto
 
