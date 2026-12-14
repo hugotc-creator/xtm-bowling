@@ -10,12 +10,6 @@ licencia CC0 (o equivalente de uso comercial libre) y sin gente en el encuadre.
 
 Se deja aquí el origen de cada una por si alguna vez hay que justificarlo.
 
-## `pista-hero.jpg`
-- Descripción: Pista de bolos vacía con los bolos iluminados al fondo
-- Título original: Bowling Alley
-- Licencia: CC0 1.0
-- Fuente: stocksnap — https://stocksnap.io/photo/bowling-alley-MDJKESUW8P
-
 ## `bolos-strike.jpg`
 - Descripción: Bola entrando en el triángulo de bolos
 - Título original: Free bowling pins ball lined
@@ -51,6 +45,13 @@ Se deja aquí el origen de cada una por si alguna vez hay que justificarlo.
 - Título original: Candlepin lanes with balls being returned, Bayberry 2026-02-28
 - Licencia: CC0 1.0
 - Fuente: wikimedia — https://commons.wikimedia.org/w/index.php?curid=185330361
+
+## `hero-bola.png`
+
+No es una foto de ambiente: es la imagen oficial de catálogo de la **Storm Phaze II**,
+la misma que se usa en su ficha, guardada en PNG para conservar el fondo transparente
+y que la bola recorte limpia sobre el navy del hero. Para cambiar la bola de la
+portada basta con generar otro PNG desde la foto de catálogo que corresponda.
 
 ## Fotos de producto
 
